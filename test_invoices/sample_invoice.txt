@@ -1,0 +1,8 @@
+From: Acme Supplies Ltd
+Invoice #: ACME-2025-001
+Date: 2025-09-10
+Subtotal: 1,000.00
+Tax: 160.00
+Total: 1,160.00
+
+Thank you for your business.

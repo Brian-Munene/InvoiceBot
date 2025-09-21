@@ -1,0 +1,19 @@
+"""
+# Vendor normalization mapping
+
+"""
+
+# This YAML file defines a mapping of vendor names or patterns to
+# normalized vendor names. The extract_fields module can load this
+# file and use it to standardize vendor names extracted from
+# invoices.
+
+# Example:
+#   - pattern: "Acme Corporation"
+#     canonical: "Acme Corp"
+#   - pattern: "ACME CORP"
+#     canonical: "Acme Corp"
+
+vendors:
+  - pattern: "Example Vendor Inc."
+    canonical: "Example Vendor"
